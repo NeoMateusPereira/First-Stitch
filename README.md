@@ -10,8 +10,10 @@
 
 
 ## Samenvatting
-Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker beantwoordt:   
-(in deze samenvatting moet een lezer de essentie meekrijgen van de volledige GitHub zonder deze te moeten lezen)   
+Jongeren zijn de wegwerpcultuur beu en zoeken naar oplossingen. Er is intresse om te leren naaien, maar vaak zijn ze bang, of lopen ze vast bij het gebruiken van een naaimachine. First-Stitch helpt de drempel te verkleinen en leert jongeren werken met een naaimachine. Ze worden ondersteund bij het opstarten van de naaimachine, het repareren van kleding en vorderent ook nieuwe artikelen naaien. Dit werd onderzocht aan de hand van interviews (N = 3 + 4) en benchmarktonderzoek (N = 10 + 10). 
+
+*Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker beantwoordt:   
+(in deze samenvatting moet een lezer de essentie meekrijgen van de volledige GitHub zonder deze te moeten lezen)*   
 
 - Wat is het probleem? (cfr. 'wie heeft welk probleem?').
 - Hoe heb je dit onderzocht? Hoe zag jouw proces eruit om tot een oplossing te komen? Als je onderzoeksmethoden vermeldt, geef ook altijd de steekproefgrootte mee (vb. *"Op basis van contextual inquiries (N=5) werden nachtelijke patronen en de emotionele beleving onderzocht."*)
@@ -21,7 +23,7 @@ Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker 
   <img src="img/hero_example.png" width="100%">
 </p>
 
-Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als *"Slaapregressie bij jonge kinderen vormt een terugkerend probleem voor gezinnen."*) ([zie APA stijl](https://www.scribbr.nl/category/apa-stijl/)). Zoals bijvoorbeeld (Thomas & Ritter, 2022) [^1] .    
+Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als *"Slaapregressie bij jonge kinderen vormt een terugkerend probleem voor gezinnen."*) ([zie APA stijl](https://www.scribbr.nl/category/apa-stijl/)). Zoals bijvoorbeeld (Thomas & Ritter, 2022) *[^1] .    
 
 ## Inhoudstafel
 
